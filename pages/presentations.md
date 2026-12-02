@@ -11,9 +11,9 @@ nav_order: 2
 * * *
 
 ### 2026
-- Feather, C., Der, A., **Schares, E.** (2026, Sept. 15). Financial flows and system sustainability. OAFWD Working Group. Presented at the 18th Berlin Open Access Conference. Berlin, Germany.
+- Feather, C., Der, A., **Schares, E.** (2026, Sept. 15). Financial flows and system sustainability. OAFWD Working Group. Presented at the [18th Berlin Open Access Conference](https://oaforward.org/b18-conference/agenda/). Berlin, Germany.
 
-- **Schares, E.** (2026, Sept. 9). A graphical causal model of hybrid journal subscription prices. Poster presented at the STI-ENID 30th Annual International Conference. Antwerp, Belgium. [10.5281/zenodo.22656574](https://doi.org/10.5281/zenodo.22656574).
+- **Schares, E.** (2026). Hybrid journal subscription prices are affected by multiple interacting variables. Poster presented at the STI-ENID 30th Annual International Conference. Antwerp, Belgium. [https://dr.lib.iastate.edu/handle/20.500.12876/109171](https://dr.lib.iastate.edu/handle/20.500.12876/109171).
 
 - **Schares, E.**, Sinn, R., McKelvey, H., & McLain, R. (2026, June 9). Intro to Unsub. _SPARC webinar_, 205 registrants, 95 live attendees.
 
